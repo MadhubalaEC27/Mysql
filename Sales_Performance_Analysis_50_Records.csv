@@ -1,0 +1,51 @@
+Order_ID,Order_Date,Month,Region,City,Customer_ID,Customer_Segment,Product,Category,Sales_Channel,Quantity,Unit_Price,Discount_Pct,Sales_Revenue,Cost,Profit,Profit_Margin_Pct,Payment_Mode,Order_Status
+ORD-10028,2026-01-02,2026-01,West,Erode,CUST-1009,Corporate,Microwave Oven,Appliances,Online,1,"9,700.00",5%,"9,215.00","6,391.19","2,823.81",30.6%,Credit Card,Completed
+ORD-10003,2026-01-04,2026-01,South,Madurai,CUST-1028,Consumer,Tablet,Electronics,Online,3,"21,120.00",5%,"60,192.00","45,730.99","14,461.01",24.0%,Debit Card,Completed
+ORD-10016,2026-01-04,2026-01,West,Coimbatore,CUST-1004,Consumer,Laptop,Electronics,Mobile App,1,"50,640.00",10%,"45,576.00","37,111.74","8,464.26",18.6%,Credit Card,Shipped
+ORD-10049,2026-01-10,2026-01,North,Vellore,CUST-1004,Small Business,Dining Table,Furniture,Online,1,"23,010.00",0%,"23,010.00","14,173.90","8,836.10",38.4%,Credit Card,Completed
+ORD-10045,2026-01-11,2026-01,Central,Trichy,CUST-1031,Consumer,Dining Table,Furniture,Online,1,"22,860.00",15%,"19,431.00","14,675.13","4,755.87",24.5%,Cash on Delivery,Returned
+ORD-10050,2026-01-11,2026-01,South,Madurai,CUST-1016,Consumer,Wireless Earbuds,Electronics,Retail Store,1,"2,550.00",10%,"2,295.00","1,489.34",805.66,35.1%,Cash on Delivery,Shipped
+ORD-10031,2026-01-13,2026-01,South,Madurai,CUST-1022,Corporate,Office Chair,Furniture,Mobile App,3,"7,010.00",0%,"21,030.00","12,477.82","8,552.18",40.7%,UPI,Completed
+ORD-10002,2026-01-16,2026-01,West,Coimbatore,CUST-1014,Consumer,LED Desk Lamp,Home & Living,Online,1,"1,520.00",5%,"1,444.00",772.72,671.28,46.5%,Cash on Delivery,Completed
+ORD-10029,2026-01-19,2026-01,West,Erode,CUST-1010,Consumer,Laptop,Electronics,Online,4,"53,540.00",15%,"182,036.00","165,746.02","16,289.98",8.9%,Credit Card,Shipped
+ORD-10032,2026-01-20,2026-01,South,Tirunelveli,CUST-1015,Consumer,Double Bed,Furniture,Online,3,"25,930.00",0%,"77,790.00","51,998.71","25,791.29",33.2%,Net Banking,Completed
+ORD-10041,2026-01-26,2026-01,North,Vellore,CUST-1016,Small Business,Wireless Earbuds,Electronics,Online,3,"2,540.00",20%,"6,096.00","4,606.91","1,489.09",24.4%,Net Banking,Completed
+ORD-10010,2026-02-02,2026-02,Central,Trichy,CUST-1025,Consumer,Double Bed,Furniture,Retail Store,5,"25,900.00",0%,"129,500.00","86,979.21","42,520.79",32.8%,Cash on Delivery,Returned
+ORD-10005,2026-02-05,2026-02,North,Chennai,CUST-1015,Corporate,Smart TV,Electronics,Mobile App,3,"31,620.00",5%,"90,117.00","72,072.67","18,044.33",20.0%,Credit Card,Completed
+ORD-10012,2026-02-24,2026-02,Central,Thanjavur,CUST-1033,Corporate,Tablet,Electronics,Online,1,"23,000.00",15%,"19,550.00","17,352.12","2,197.88",11.2%,Cash on Delivery,Completed
+ORD-10024,2026-03-09,2026-03,Central,Thanjavur,CUST-1030,Consumer,Smart TV,Electronics,Online,2,"32,200.00",0%,"64,400.00","47,799.48","16,600.52",25.8%,Cash on Delivery,Completed
+ORD-10025,2026-03-09,2026-03,West,Erode,CUST-1005,Small Business,Dining Table,Furniture,Online,1,"22,100.00",0%,"22,100.00","14,691.49","7,408.51",33.5%,Cash on Delivery,Completed
+ORD-10044,2026-03-20,2026-03,West,Salem,CUST-1005,Consumer,Sofa Set,Furniture,Retail Store,1,"27,180.00",5%,"25,821.00","18,239.18","7,581.82",29.4%,Cash on Delivery,Shipped
+ORD-10037,2026-03-31,2026-03,Central,Thanjavur,CUST-1026,Consumer,Smartphone,Electronics,Online,1,"18,510.00",10%,"16,659.00","13,137.69","3,521.31",21.1%,Net Banking,Completed
+ORD-10043,2026-05-03,2026-05,Central,Thanjavur,CUST-1029,Consumer,Mixer Grinder,Appliances,Online,1,"3,950.00",0%,"3,950.00","2,380.59","1,569.41",39.7%,Net Banking,Shipped
+ORD-10023,2026-05-07,2026-05,North,Chennai,CUST-1006,Consumer,Vacuum Cleaner,Home & Living,Retail Store,1,"8,000.00",10%,"7,200.00","4,886.27","2,313.73",32.1%,Debit Card,Completed
+ORD-10030,2026-05-08,2026-05,West,Coimbatore,CUST-1023,Corporate,Office Chair,Furniture,Mobile App,3,"7,090.00",0%,"21,270.00","12,003.51","9,266.49",43.6%,Credit Card,Completed
+ORD-10035,2026-05-11,2026-05,North,Chennai,CUST-1028,Consumer,Water Purifier,Home & Living,Retail Store,4,"12,800.00",0%,"51,200.00","32,587.90","18,612.10",36.4%,Debit Card,Completed
+ORD-10004,2026-05-16,2026-05,North,Chennai,CUST-1030,Consumer,Study Desk,Furniture,Online,1,"7,600.00",15%,"6,460.00","4,509.52","1,950.48",30.2%,Credit Card,Shipped
+ORD-10011,2026-05-17,2026-05,West,Erode,CUST-1008,Consumer,Washing Machine,Appliances,Online,5,"24,900.00",0%,"124,500.00","94,624.44","29,875.56",24.0%,Credit Card,Completed
+ORD-10033,2026-05-23,2026-05,West,Coimbatore,CUST-1018,Consumer,Air Purifier,Home & Living,Online,5,"11,040.00",15%,"46,920.00","34,775.88","12,144.12",25.9%,Debit Card,Completed
+ORD-10039,2026-06-08,2026-06,West,Salem,CUST-1013,Consumer,Laptop,Electronics,Online,2,"53,820.00",0%,"107,640.00","80,177.43","27,462.57",25.5%,Cash on Delivery,Completed
+ORD-10015,2026-06-09,2026-06,Central,Trichy,CUST-1024,Consumer,Air Purifier,Home & Living,Online,1,"10,520.00",0%,"10,520.00","6,867.50","3,652.50",34.7%,Cash on Delivery,Completed
+ORD-10036,2026-06-10,2026-06,West,Coimbatore,CUST-1020,Consumer,Office Chair,Furniture,Online,2,"6,840.00",0%,"13,680.00","8,039.09","5,640.91",41.2%,Net Banking,Shipped
+ORD-10006,2026-07-01,2026-07,West,Salem,CUST-1018,Corporate,Smart TV,Electronics,Retail Store,1,"32,730.00",0%,"32,730.00","23,986.63","8,743.37",26.7%,Cash on Delivery,Completed
+ORD-10048,2026-07-14,2026-07,West,Erode,CUST-1014,Consumer,Sofa Set,Furniture,Mobile App,1,"28,710.00",15%,"24,403.50","18,291.66","6,111.84",25.0%,UPI,Completed
+ORD-10040,2026-07-16,2026-07,South,Tirunelveli,CUST-1026,Consumer,Smartphone,Electronics,Mobile App,3,"18,690.00",10%,"50,463.00","39,462.36","11,000.64",21.8%,Cash on Delivery,Completed
+ORD-10009,2026-07-24,2026-07,West,Erode,CUST-1015,Small Business,Tablet,Electronics,Retail Store,1,"21,000.00",0%,"21,000.00","15,486.30","5,513.70",26.3%,Net Banking,Completed
+ORD-10020,2026-07-28,2026-07,South,Tirunelveli,CUST-1031,Consumer,Study Desk,Furniture,Mobile App,1,"7,130.00",5%,"6,773.50","4,423.97","2,349.53",34.7%,Net Banking,Completed
+ORD-10021,2026-08-05,2026-08,North,Vellore,CUST-1032,Consumer,Mixer Grinder,Appliances,Online,1,"3,890.00",0%,"3,890.00","2,375.84","1,514.16",38.9%,UPI,Completed
+ORD-10019,2026-08-25,2026-08,West,Salem,CUST-1005,Consumer,Water Purifier,Home & Living,Online,2,"12,550.00",0%,"25,100.00","15,541.29","9,558.71",38.1%,Credit Card,Completed
+ORD-10022,2026-09-02,2026-09,North,Vellore,CUST-1034,Consumer,Air Purifier,Home & Living,Online,1,"11,100.00",10%,"9,990.00","7,062.16","2,927.84",29.3%,UPI,Completed
+ORD-10013,2026-09-08,2026-09,North,Chennai,CUST-1008,Small Business,Mixer Grinder,Appliances,Online,1,"3,830.00",0%,"3,830.00","2,418.66","1,411.34",36.8%,UPI,Returned
+ORD-10042,2026-09-16,2026-09,Central,Trichy,CUST-1029,Small Business,Wardrobe,Furniture,Online,3,"19,130.00",0%,"57,390.00","36,958.86","20,431.14",35.6%,Net Banking,Shipped
+ORD-10014,2026-09-30,2026-09,South,Madurai,CUST-1009,Corporate,Water Purifier,Home & Living,Online,2,"12,630.00",20%,"20,208.00","16,721.12","3,486.88",17.3%,Credit Card,Shipped
+ORD-10017,2026-10-20,2026-10,South,Tirunelveli,CUST-1016,Corporate,Office Chair,Furniture,Online,1,"6,750.00",5%,"6,412.50","3,904.67","2,507.83",39.1%,UPI,Shipped
+ORD-10034,2026-10-25,2026-10,Central,Thanjavur,CUST-1003,Consumer,Office Chair,Furniture,Online,3,"6,760.00",20%,"16,224.00","11,400.73","4,823.27",29.7%,Cash on Delivery,Completed
+ORD-10046,2026-11-05,2026-11,West,Salem,CUST-1032,Consumer,Office Chair,Furniture,Retail Store,1,"6,910.00",10%,"6,219.00","4,079.68","2,139.32",34.4%,Net Banking,Completed
+ORD-10027,2026-11-06,2026-11,West,Salem,CUST-1022,Consumer,Microwave Oven,Appliances,Retail Store,1,"9,890.00",0%,"9,890.00","6,797.45","3,092.55",31.3%,Debit Card,Completed
+ORD-10047,2026-11-15,2026-11,North,Vellore,CUST-1002,Small Business,Vacuum Cleaner,Home & Living,Retail Store,1,"8,320.00",0%,"8,320.00","5,142.59","3,177.41",38.2%,UPI,Completed
+ORD-10001,2026-11-24,2026-11,West,Coimbatore,CUST-1002,Corporate,Air Conditioner,Appliances,Online,3,"36,640.00",15%,"93,432.00","78,652.90","14,779.10",15.8%,Net Banking,Completed
+ORD-10018,2026-12-01,2026-12,West,Coimbatore,CUST-1004,Consumer,Sofa Set,Furniture,Mobile App,1,"27,140.00",5%,"25,783.00","17,133.20","8,649.80",33.5%,Credit Card,Completed
+ORD-10008,2026-12-02,2026-12,South,Tirunelveli,CUST-1026,Small Business,Double Bed,Furniture,Online,1,"25,610.00",5%,"24,329.50","17,236.61","7,092.89",29.2%,Net Banking,Completed
+ORD-10026,2026-12-08,2026-12,North,Vellore,CUST-1020,Small Business,Wireless Earbuds,Electronics,Mobile App,1,"2,400.00",0%,"2,400.00","1,446.13",953.87,39.7%,Debit Card,Completed
+ORD-10038,2026-12-12,2026-12,West,Salem,CUST-1033,Consumer,Washing Machine,Appliances,Retail Store,1,"24,390.00",10%,"21,951.00","17,933.43","4,017.57",18.3%,Credit Card,Shipped
+ORD-10007,2026-12-17,2026-12,West,Erode,CUST-1004,Consumer,Laptop,Electronics,Mobile App,1,"49,740.00",15%,"42,279.00","37,505.49","4,773.51",11.3%,Debit Card,Completed
